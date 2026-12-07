@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "AI Blocker: Enable", "type": "shell", "command": "node .vscode/ai-blocker.mjs enable", "problemMatcher": [] },
+    { "label": "AI Blocker: Disable", "type": "shell", "command": "node .vscode/ai-blocker.mjs disable", "problemMatcher": [] },
+    { "label": "AI Blocker: Status", "type": "shell", "command": "node .vscode/ai-blocker.mjs status", "problemMatcher": [] }
+  ]
+}
